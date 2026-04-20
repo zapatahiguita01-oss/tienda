@@ -1,0 +1,57 @@
+/* ESTILOS GENERALES */
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #000;
+    padding: 20px;
+    text-align: center;
+}
+
+/* SECCIÓN DE PRODUCTOS */
+.productos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* TARJETA DE PRODUCTO */
+.producto {
+    border: 1px solid #00ffcc;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* BOTONES */
+button {
+    background-color: #00ffcc;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #000;
+    text-align: center;
+    padding: 10px;
+}
+.producto {
+    border: 1px solid #444;
+    padding: 10px;
+    width: 200px;
+    margin: 10px;
+}
+
+.producto img {
+    width: 100%;
+    border-radius: 10px;
+}
